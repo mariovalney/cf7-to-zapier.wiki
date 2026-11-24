@@ -1,1 +1,1 @@
-Welcome to the cf7-to-zapier wiki!
+Please, check: https://cf7-to-webhook.valney.dev/docs
